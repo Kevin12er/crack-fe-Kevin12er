@@ -52,7 +52,7 @@ function MateriPage() {
             </span>
 
             <h1 className="text-3xl font-extrabold leading-tight text-primary md:text-5xl">
-              Materi Belajar Matematika
+              Materi Belajar Bahasa Inggris
             </h1>
 
             <p className="mx-auto max-w-2xl text-sm text-secondary md:text-[15px] md:text-primary/85">

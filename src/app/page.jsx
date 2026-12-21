@@ -11,65 +11,54 @@ export default function HeroPage() {
       <Navbar />
       
       {/* Hero Section */}
-      <section className="relative bg-base px-4 pt-20 pb-24 text-white md:px-8 lg:px-12 min-h-[90vh] flex items-center">
-        {/* Abstract Background Glows */}
-        <div className="pointer-events-none absolute left-[-10%] top-[-10%] z-0 h-[600px] w-[600px] rounded-full bg-brand/10 blur-[120px] opacity-50" />
-        <div className="pointer-events-none absolute right-[-10%] bottom-[-10%] z-0 h-[500px] w-[500px] rounded-full bg-av-blue/5 blur-[100px] opacity-30" />
-
-        <div className="relative z-10 mx-auto w-full max-w-6xl">
-          <div className="flex flex-col items-center text-center gap-10">
-            {/* Badge */}
-            <div className="inline-flex items-center gap-2 rounded-full border border-line bg-surface/50 px-4 py-2 text-xs font-bold text-brand backdrop-blur-md">
-              <span className="flex h-2 w-2 rounded-full bg-brand animate-pulse" />
-              PLATFORM BELAJAR MATEMATIKA SMK #1
-            </div>
-
+      <section className="relative bg-base px-4 pt-16 pb-20 md:px-8 lg:px-12 md:pt-24 md:pb-28">
+        <div className="mx-auto w-full max-w-5xl">
+          <div className="flex flex-col items-center text-center">
             {/* Main Heading */}
-            <div className="flex flex-col gap-6 max-w-5xl">
-              <h1 className="font-jakarta text-5xl font-extrabold leading-[1.05] sm:text-7xl md:text-8xl lg:text-9xl tracking-tight text-white drop-shadow-sm">
-                Bikin Matematika <br />
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand to-emerald-400">Jadi Lebih Asik.</span>
+            <div className="flex flex-col gap-5 max-w-4xl">
+              <h1 className="font-jakarta text-4xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-primary leading-[1.15]">
+                Bikin Belajar Bahasa Inggris <br className="hidden sm:inline" />
+                <span className="text-brand">Lebih Terstruktur & Terukur</span>
               </h1>
               
-              <p className="mx-auto max-w-2xl font-jakarta text-lg text-secondary/80 leading-relaxed md:text-xl md:leading-loose">
-                Solusi belajar interaktif untuk siswa dan sistem tracking real-time untuk guru. 
-                Selesaikan tantangan, raih skor tertinggi, dan kuasai materi dengan cara yang modern.
+              <p className="mx-auto max-w-2xl font-jakarta sm:text-lg md:text-xl text-secondary leading-relaxed">
+                Platform pembelajaran interaktif khusus siswa SMK. Dilengkapi modul kurikulum, latihan soal bertahap, dan pemantauan capaian belajar langsung untuk guru.
               </p>
             </div>
 
             {/* CTA Buttons */}
-            <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto">
+            <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 w-full sm:w-auto">
               <Link
-                className="w-full sm:w-auto rounded-2xl bg-brand px-10 py-5 text-center font-jakarta font-extrabold text-base text-primary transition-all active:scale-95 hover:bg-brand-hover shadow-[0_0_40px_rgba(16,185,129,0.2)]"
+                className="w-full sm:w-auto rounded-xl bg-brand hover:bg-brand-hover px-8 py-3.5 text-center font-jakarta font-bold transition-colors shadow-sm"
                 href="/login"
               >
-                Mulai Belajar Sekarang
+                Mulai Belajar
               </Link>
               <Link
-                className="w-full sm:w-auto rounded-2xl border border-line bg-surface/40 px-10 py-5 text-center font-jakarta font-extrabold text-base text-primary transition-all hover:bg-surface hover:border-brand/30 active:scale-95"
+                className="w-full sm:w-auto rounded-xl border border-line-card bg-surface hover:bg-elevated hover:border-line-strong px-8 py-3.5 text-center font-jakarta font-semibold text-primary transition-colors"
                 href="/register"
               >
                 Daftar Akun Baru
               </Link>
             </div>
 
-            {/* Hero Stats/Social Proof */}
-            <div className="mt-10 pt-10 border-t border-line w-full grid grid-cols-2 md:grid-cols-4 gap-8">
-              <div className="flex flex-col gap-1">
-                <span className="text-3xl font-bold text-white">100+</span>
-                <span className="text-xs font-bold text-muted uppercase tracking-widest">Materi SMK</span>
+            {/* Feature Pillars */}
+            <div className="mt-16 pt-10 border-t border-line w-full grid grid-cols-2 md:grid-cols-4 gap-6 text-left">
+              <div className="flex flex-col gap-1.5 p-3 rounded-lg bg-surface/40 border border-line">
+                <span className="text-sm font-bold text-primary">Kurikulum SMK</span>
+                <span className="text-xs text-secondary leading-normal">Materi esensial disesuaikan dengan standar vokasi.</span>
               </div>
-              <div className="flex flex-col gap-1">
-                <span className="text-3xl font-bold text-white">1k+</span>
-                <span className="text-xs font-bold text-muted uppercase tracking-widest">Siswa Aktif</span>
+              <div className="flex flex-col gap-1.5 p-3 rounded-lg bg-surface/40 border border-line">
+                <span className="text-sm font-bold text-primary">Latihan Bertahap</span>
+                <span className="text-xs text-secondary leading-normal">Kuis interaktif dengan pembahasan terarah.</span>
               </div>
-              <div className="flex flex-col gap-1">
-                <span className="text-3xl font-bold text-white">Real-time</span>
-                <span className="text-xs font-bold text-muted uppercase tracking-widest">Tracking Guru</span>
+              <div className="flex flex-col gap-1.5 p-3 rounded-lg bg-surface/40 border border-line">
+                <span className="text-sm font-bold text-primary">Pantau Progres</span>
+                <span className="text-xs text-secondary leading-normal">Rekap hasil belajar transparan untuk guru & siswa.</span>
               </div>
-              <div className="flex flex-col gap-1">
-                <span className="text-3xl font-bold text-white">Gamified</span>
-                <span className="text-xs font-bold text-muted uppercase tracking-widest">Kuis Interaktif</span>
+              <div className="flex flex-col gap-1.5 p-3 rounded-lg bg-surface/40 border border-line">
+                <span className="text-sm font-bold text-primary">Akses Fleksibel</span>
+                <span className="text-xs text-secondary leading-normal">Bisa diakses optimal lewat ponsel maupun laptop.</span>
               </div>
             </div>
           </div>
@@ -77,40 +66,43 @@ export default function HeroPage() {
       </section>
 
       {/* Marquee Section */}
-      <div className="py-10 bg-surface/20 border-y border-line">
+      <div className="py-6 bg-surface/30 border-y border-line">
         <Marquee />
       </div>
 
       {/* Features Section */}
-      <section className="px-4 py-32 md:px-8 lg:px-12 bg-base relative overflow-hidden">
-        {/* Subtle decorative grid */}
-        <div className="absolute inset-0 opacity-[0.03] pointer-events-none" style={{ backgroundImage: 'radial-gradient(var(--color-line-strong) 1px, transparent 1px)', backgroundSize: '40px 40px' }} />
-        
-        <div className="relative z-10 mx-auto w-full max-w-6xl">
-          <div className="flex flex-col items-center text-center mb-20">
-            <span className="mb-4 inline-block font-jakarta text-sm font-black uppercase tracking-[0.3em] text-brand">
-              FITUR UTAMA
+      <section className="px-4 py-24 md:px-8 lg:px-12 bg-base">
+        <div className="mx-auto w-full max-w-6xl">
+          <div className="flex flex-col items-center text-center mb-16">
+            <span className="text-xs font-bold uppercase tracking-wider text-brand mb-2">
+              Fitur Utama
             </span>
-            <h2 className="font-jakarta text-4xl font-extrabold text-primary md:text-5xl lg:text-6xl max-w-3xl">
-              Didesain untuk Memaksimalkan Potensi Belajar.
+            <h2 className="font-jakarta text-3xl sm:text-4xl md:text-5xl font-extrabold text-primary max-w-2xl">
+              Fokus Membantu Pemahaman Konsep
             </h2>
-            <div className="mt-8 h-1.5 w-24 rounded-full bg-gradient-to-r from-brand to-transparent" />
+            <p className="mt-3 text-secondary text-sm sm:text-base max-w-xl">
+              Setiap bagian dirancang agar siswa dapat memahami materi langkah demi langkah tanpa merasa kewalahan.
+            </p>
           </div>
           
           <Card />
         </div>
       </section>
 
-      {/* Simple CTA Section before footer */}
-      <section className="px-4 py-24 md:px-8 lg:px-12">
-        <div className="mx-auto w-full max-w-5xl rounded-[2.5rem] bg-gradient-to-br from-brand/20 to-surface border border-brand/20 p-10 md:p-20 text-center">
-          <h2 className="text-3xl md:text-5xl font-extrabold text-white mb-6">Siap Untuk Jadi Jagoan Matematika?</h2>
-          <p className="text-secondary text-lg mb-10 max-w-2xl mx-auto">Gabung sekarang dan rasakan pengalaman belajar yang berbeda dari biasanya.</p>
+      {/* CTA Section before footer */}
+      <section className="px-4 py-20 md:px-8 lg:px-12">
+        <div className="mx-auto w-full max-w-4xl rounded-2xl bg-surface border border-line-card p-8 md:p-14 text-center">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-primary mb-3">
+            Siap Memulai Pembelajaran?
+          </h2>
+          <p className="text-secondary text-sm mb-8 max-w-xl mx-auto leading-relaxed">
+            Buat akun sekarang untuk mengakses bank soal, modul materi, dan pelacakan hasil belajar Bahasa Inggris.
+          </p>
           <Link
             href="/register"
-            className="inline-block rounded-2xl bg-brand px-12 py-5 font-jakarta font-black text-primary shadow-xl shadow-brand/20 hover:scale-105 transition-transform"
+            className="inline-block rounded-xl bg-brand hover:bg-brand-hover px-8 py-3.5 font-jakarta font-bold  transition-colors shadow-sm"
           >
-            GABUNG SEKARANG — GRATIS
+            Daftar Sekarang
           </Link>
         </div>
       </section>

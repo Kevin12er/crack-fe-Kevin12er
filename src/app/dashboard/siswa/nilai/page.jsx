@@ -44,7 +44,7 @@ export default function NilaiSiswaDashboardPage() {
           attempt.quiz?.course?.name ||
           relatedQuiz?.course?.title ||
           relatedQuiz?.course?.name ||
-          "Matematika SMK";
+          "Bahasa Inggris SMK";
 
         // ✅ PERBAIKAN CEK STATUS & SCORE NULL:
         const rawScore = attempt.score ?? attempt.result?.score;

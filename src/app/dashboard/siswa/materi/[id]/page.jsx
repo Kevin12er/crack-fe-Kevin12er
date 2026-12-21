@@ -105,7 +105,7 @@ export default function DetailMateriPage({ params }) {
           <article className="flex flex-col gap-6 rounded-3xl border border-line bg-surface p-6 shadow-sm md:p-10">
             <header className="border-b border-line pb-5">
               <span className="mb-3 inline-block rounded-full bg-brand/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-brand">
-                {material.course?.title || material.course?.name || "Materi Matematika"}
+                {material.course?.title || material.course?.name || "Materi Bahasa Inggris"}
               </span>
               <h1 className="text-2xl font-extrabold leading-tight text-brand md:text-4xl">
                 {material.title}

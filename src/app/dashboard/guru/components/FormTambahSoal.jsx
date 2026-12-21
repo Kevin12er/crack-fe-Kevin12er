@@ -200,7 +200,7 @@ export default function FormTambahSoal({ onTambahSoal, quizzes = [] }) {
             >
               {courses.map((c) => (
                 <option key={c.id} value={c.id}>
-                  {c.title || c.name || "Modul Matematika"}
+                  {c.title || c.name || "Modul Bahasa Inggris"}
                 </option>
               ))}
             </select>

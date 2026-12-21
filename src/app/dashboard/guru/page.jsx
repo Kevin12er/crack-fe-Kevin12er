@@ -87,7 +87,7 @@ export default function DashboardGuruPage() {
           res.quiz?.course?.name ||
           res.course?.title ||
           res.course?.name ||
-          "Matematika SMK";
+          "Bahasa Inggris SMK";
 
         // Judul Kuis
         const judulKuis =

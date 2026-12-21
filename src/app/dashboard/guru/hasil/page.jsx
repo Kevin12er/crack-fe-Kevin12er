@@ -58,7 +58,7 @@ export default function HasilUjianGuruPage() {
           res.quiz?.course?.name ||
           res.course?.title ||
           res.course?.name ||
-          "Matematika SMK";
+          "Bahasa Inggris SMK";
 
         const judulKuis =
           res.quiz?.title || res.quizTitle || res.title || "Bank Soal Evaluasi";

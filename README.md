@@ -1,147 +1,88 @@
-# Crack Frontend
+# LearnBridge
 
-Platform pembelajaran online matematika yang dibangun dengan Next.js untuk mendukung proses belajar mengajar matematika antara guru dan siswa.
+LearnBridge adalah aplikasi pembelajaran Bahasa Inggris untuk siswa SMK. Siswa dapat membuka materi, mengerjakan kuis, dan melihat nilai. Guru dapat mengelola materi dan soal serta meninjau hasil pengerjaan siswa.
 
-##  Fitur Utama
+## Fitur
 
-- **Dashboard Guru (Instructor)**
-  - Pengelolaan materi pembelajaran (*CRUD Course & Materials*).
-  - Manajemen bank soal dan kuis interaktif.
-  - Pemantauan (*tracking*) statistik hasil belajar dan nilai siswa.
-
-- **Dashboard Siswa (Student)**
-  - Akses modul pembelajaran dan materi interaktif.
-  - Pengerjaan latihan soal dan kuis secara *real-time*.
-  - Riwayat nilai dan laporan perkembangan belajar mandiri.
-
-- **Autentikasi & Otorisasi (RBAC)**
-  - Sistem Login dan Registrasi berbasis JWT (*JSON Web Token*).
-  - Proteksi *route* berdasarkan *Role-Based Access Control* (Guru vs. Siswa).
-
-- **Manajemen Nilai & Evaluasi**
-  - Kalkulasi skor otomatis setelah pengerjaan kuis.
-  - Laporan rekapitulasi performa dan riwayat evaluasi siswa.
+- **Siswa:** melihat katalog kursus, membaca materi, mengikuti kuis, dan melihat hasil serta riwayat nilai.
+- **Guru:** mengelola kursus dan materi, membuat kuis dan soal, serta meninjau hasil dan jawaban siswa.
+- **Akun:** registrasi dan login melalui API, dengan tampilan dashboard berbeda untuk guru dan siswa.
+- **Landing page responsif:** halaman utama menyediakan tautan untuk masuk dan membuat akun.
 
 ## Teknologi
 
-- **Frontend**: Next.js 16, React 19
-- **Styling**: Tailwind CSS 4
-- **Form**: React Hook Form
-- **Runtime**: Node.js
-- **Deploy**: Vercel
+- Next.js 16 dan React 19
+- Tailwind CSS 4
+- React Hook Form dan Sonner
+- API backend terpisah; permintaan API ditangani di `src/lib/api.js`
 
-##  Struktur Folder Project
+## Persyaratan
 
-```text
-src
-├── app
-│   ├── components
-│   │   ├── layout
-│   │   │   ├── Footer.jsx
-│   │   │   └── Navbar.jsx
-│   │   └── ui
-│   │       ├── Card.jsx
-│   │       └── Marquee.jsx
-│   ├── context
-│   │   └── authcontext.jsx
-│   ├── courses
-│   │   ├── [id]
-│   │   │   └── page.jsx
-│   │   └── page.jsx
-│   ├── dashboard
-│   │   ├── greeting.jsx
-│   │   ├── guru
-│   │   │   ├── components
-│   │   │   │   ├── FormTambahSoal.jsx
-│   │   │   │   └── TabelHasilSiswa.jsx
-│   │   │   ├── hasil
-│   │   │   │   └── page.jsx
-│   │   │   ├── kelola-soal
-│   │   │   │   └── page.jsx
-│   │   │   ├── layout.jsx
-│   │   │   ├── materi
-│   │   │   │   └── page.jsx
-│   │   │   └── page.jsx
-│   │   ├── sidebar.jsx
-│   │   └── siswa
-│   │       ├── components
-│   │       │   ├── continuecard.jsx
-│   │       │   ├── progresscard.jsx
-│   │       │   └── statcards.jsx
-│   │       ├── kuis
-│   │       │   ├── [id]
-│   │       │   │   └── page.jsx
-│   │       │   └── page.jsx
-│   │       ├── latihan-soal
-│   │       │   └── page.jsx
-│   │       ├── layout.jsx
-│   │       ├── materi
-│   │       │   ├── components
-│   │       │   │   └── MateriCards.jsx
-│   │       │   ├── [id]
-│   │       │   │   └── page.jsx
-│   │       │   └── page.jsx
-│   │       ├── nilai
-│   │       │   └── page.jsx
-│   │       └── page.jsx
-│   ├── favicon.ico
-│   ├── globals.css
-│   ├── layout.jsx
-│   ├── login
-│   │   └── page.jsx
-│   ├── page.jsx
-│   ├── pengaturan
-│   │   └── page.jsx
-│   └── register
-│       └── page.jsx
-└── lib
-    └── api.js
-```
+- Node.js 20.9 atau lebih baru
+- npm
+- API backend yang dapat diakses aplikasi
 
-## Memulai
+## Menjalankan secara lokal
 
-1. **Install dependencies**
+1. Pasang dependensi:
 
    ```bash
    npm install
    ```
 
-2. **Jalankan development server**
+2. Opsional, atur URL API di file `.env.local` pada root proyek:
+
+   ```env
+   NEXT_PUBLIC_API_URL=http://localhost:3001
+   ```
+
+   Jika variabel ini tidak diatur, aplikasi menggunakan URL backend bawaan yang ditentukan di `src/lib/api.js`. Sesuaikan URL dengan backend yang tersedia. Variabel berawalan `NEXT_PUBLIC_` dapat diakses dari browser; jangan simpan rahasia di dalamnya.
+
+3. Jalankan server pengembangan:
 
    ```bash
    npm run dev
    ```
 
-3. Buka [http://localhost:3000](http://localhost:3000) di browser
+4. Buka [http://localhost:3000](http://localhost:3000).
 
-## Perintah Tersedia
+## Perintah npm
 
-- `npm run dev` - Jalankan development server
-- `npm run build` - Build untuk production
-- `npm start` - Jalankan production server
-- `npm run lint` - Jalankan linter
+| Perintah        | Kegunaan                        |
+| --------------- | ------------------------------- |
+| `npm run dev`   | Menjalankan server pengembangan |
+| `npm run build` | Membuat build produksi          |
+| `npm start`     | Menjalankan build produksi      |
+| `npm run lint`  | Menjalankan ESLint              |
 
-## Live URL LearnBridge
-[www.learnbridge.fun](www.learnbridge.fun)
+## Halaman aplikasi
 
+| Peran | Halaman                                                                                                                                                                                            |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Umum  | `/`, `/courses`, `/courses/[id]`, `/login`, `/register`, `/pengaturan`                                                                                                                             |
+| Guru  | `/dashboard/guru`, `/dashboard/guru/materi`, `/dashboard/guru/materi/[id]`, `/dashboard/guru/kelola-soal`, `/dashboard/guru/hasil`                                                                 |
+| Siswa | `/dashboard/siswa`, `/dashboard/siswa/materi`, `/dashboard/siswa/materi/[id]`, `/dashboard/siswa/kuis`, `/dashboard/siswa/kuis/[id]`, `/dashboard/siswa/kuis/[id]/hasil`, `/dashboard/siswa/nilai` |
 
-## Screenshot
+## Demo
 
+[learnbridge.fun](https://www.learnbridge.fun)
 
-### Hero Page
-<p align="left">
-    <img src="docs/images/HeroDesktop.png" alt="Tampilan hero desktop" width="700">
-    <img src="docs/images/HeroMobile.png" alt="Tampilan hero desktop" width="250" height="500">
-</p>
+## Tangkapan layar
 
-### Dashboard Siswa
-<p align="left">
-    <img src="docs/images/dashboardsiswa.png" alt="Tampilan hero desktop" width="700" height="450">
-    <img src="docs/images/MobileDashboardSiswa.png" alt="Tampilan hero desktop" width="250" height="500">
-</p>
+### Halaman utama
 
-### Dashboard Guru
-<p align="left">
-    <img src="docs/images/DashboardGuru.png" alt="Tampilan hero desktop" width="700">
-    <img src="docs/images/MobiledashboardGuru.png" alt="Tampilan hero desktop" width="250" height="550">
-</p>
+![Halaman utama LearnBridge di desktop](docs/images/HeroDesktop.png)
+
+![Halaman utama LearnBridge di ponsel](docs/images/HeroMobile.png)
+
+### Dashboard siswa
+
+![Dashboard siswa di desktop](docs/images/dashboardsiswa.png)
+
+![Dashboard siswa di ponsel](docs/images/MobileDashboardSiswa.png)
+
+### Dashboard guru
+
+![Dashboard guru di desktop](docs/images/DashboardGuru.png)
+
+![Dashboard guru di ponsel](docs/images/MobiledashboardGuru.png)
