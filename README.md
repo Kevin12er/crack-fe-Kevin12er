@@ -7,6 +7,7 @@ LearnBridge adalah aplikasi pembelajaran Bahasa Inggris untuk siswa SMK. Siswa d
 - **Siswa:** melihat katalog kursus, membaca materi, mengikuti kuis, dan melihat hasil serta riwayat nilai.
 - **Guru:** mengelola kursus dan materi, membuat kuis dan soal, serta meninjau hasil dan jawaban siswa.
 - **Akun:** registrasi dan login melalui API, dengan tampilan dashboard berbeda untuk guru dan siswa.
+- **Katalog kursus:** pencarian berdasarkan kata kunci, filter kategori, dan rentang harga.
 - **Landing page responsif:** halaman utama menyediakan tautan untuk masuk dan membuat akun.
 
 ## Teknologi
@@ -36,7 +37,7 @@ LearnBridge adalah aplikasi pembelajaran Bahasa Inggris untuk siswa SMK. Siswa d
    NEXT_PUBLIC_API_URL=http://localhost:3001
    ```
 
-   Jika variabel ini tidak diatur, aplikasi menggunakan URL backend bawaan yang ditentukan di `src/lib/api.js`. Sesuaikan URL dengan backend yang tersedia. Variabel berawalan `NEXT_PUBLIC_` dapat diakses dari browser; jangan simpan rahasia di dalamnya.
+   Jika variabel ini tidak diatur, aplikasi memakai backend produksi bawaan (`https://crack-be-kevin12er-production.up.railway.app`) yang ditentukan di `src/lib/api.js`. Gunakan variabel ini untuk menunjuk backend lain, misalnya backend lokal saat pengembangan. Variabel berawalan `NEXT_PUBLIC_` dapat diakses dari browser; jangan simpan rahasia di dalamnya.
 
 3. Jalankan server pengembangan:
 
@@ -71,18 +72,40 @@ LearnBridge adalah aplikasi pembelajaran Bahasa Inggris untuk siswa SMK. Siswa d
 
 ### Halaman utama
 
-![Halaman utama LearnBridge di desktop](docs/images/HeroDesktop.png)
+<p align="left">
+  <img src="docs/images/HeroDesktop.png" alt="Halaman utama LearnBridge di desktop" width="640" />
+</p>
 
-![Halaman utama LearnBridge di ponsel](docs/images/HeroMobile.png)
+<p align="left">
+  <img src="docs/images/HeroMobile.png" alt="Halaman utama LearnBridge di ponsel" width="240" />
+</p>
+
+### Login
+
+<p align="left">
+  <img src="docs/images/LoginDesktop.png" alt="Halaman login LearnBridge di desktop" width="640" />
+</p>
+
+<p align="left">
+  <img src="docs/images/LoginMobile.png" alt="Halaman login LearnBridge di ponsel" width="240" />
+</p>
 
 ### Dashboard siswa
 
-![Dashboard siswa di desktop](docs/images/dashboardsiswa.png)
+<p align="left">
+  <img src="docs/images/dashboardsiswa.png" alt="Dashboard siswa di desktop" width="640" />
+</p>
 
-![Dashboard siswa di ponsel](docs/images/MobileDashboardSiswa.png)
+<p align="left">
+  <img src="docs/images/MobileDashboardSiswa.png" alt="Dashboard siswa di ponsel" width="240" />
+</p>
 
 ### Dashboard guru
 
-![Dashboard guru di desktop](docs/images/DashboardGuru.png)
+<p align="left">
+  <img src="docs/images/DashboardGuru.png" alt="Dashboard guru di desktop" width="640" />
+</p>
 
-![Dashboard guru di ponsel](docs/images/MobiledashboardGuru.png)
+<p align="left">
+  <img src="docs/images/MobiledashboardGuru.png" alt="Dashboard guru di ponsel" width="240" />
+</p>
